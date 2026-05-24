@@ -1,0 +1,13 @@
+# env
+.env
+
+# PHP
+/vendor/
+*.log
+
+# OS
+.DS_Store
+
+# uploads / runtime
+/storage/
+
